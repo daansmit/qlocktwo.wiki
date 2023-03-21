@@ -17,3 +17,21 @@
 
 > Hardware to test
 > * [DCF77 longwave time signal receiver](https://nl.aliexpress.com/item/1005004684493567.html)
+
+### Pricing
+
+| Part | +/- cost |
+|---|---|
+| Ledstrip | € 20,00 |
+| Brain | € 2,00 |
+| Klok | € 1,50 |
+| USB connector | € 1,00 |
+| Voltage drop | € 1,00 |
+| Overige elektra | € 3,00 |
+| Voorplaat hout | € 12,00 |
+| Achterplaat hout | € 3,00 |
+| Laserwerk stelpost | € 20,00 |
+| USB adapter | € 4,00 |
+| USB-C kabel | € 3,50 |
+|---|---|
+| Total | € 71,00 |

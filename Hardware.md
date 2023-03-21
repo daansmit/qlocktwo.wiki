@@ -33,5 +33,5 @@
 | Laserwerk stelpost | € 20,00 |
 | USB adapter | € 4,00 |
 | USB-C kabel | € 3,50 |
-|---|---|
-| Total | € 71,00 |
+| | |
+| **Total** | **€ 71,00** |
